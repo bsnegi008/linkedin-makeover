@@ -16,7 +16,10 @@ It works for job seekers, founders and business owners, freelancers, and people 
 
 ## How to use it
 
-1. **Add the skill to Claude.** Download the ZIP above. In Claude's settings, turn on code execution, then upload the ZIP under Skills. [Anthropic's guide](https://support.claude.com/en/articles/12512180) shows where these are.
+1. **Add the skill to Claude.** Download the ZIP above and do not unzip it. Then:
+   - In Claude, open Settings, then Capabilities, and turn on "Code execution and file creation" (it may be called "Create and edit files").
+   - Open [Plugins](https://claude.ai/plugins), click Add, then "Upload plugin", and choose the ZIP. If your sidebar shows "Customize" instead, go to Customize, then Skills, click +, "Create skill", then "Upload a skill".
+   - Stuck? See [Anthropic's guide](https://support.claude.com/en/articles/12512180).
 2. **Give Claude your profile.** On a computer, open your LinkedIn profile and choose "Save to PDF". Attach the PDF and a screenshot of the top of your profile.
 3. **Say your goal.** For example:
    > Do my LinkedIn makeover. I want a job as a data analyst in Pune.
