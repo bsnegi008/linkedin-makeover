@@ -12,7 +12,7 @@ A free skill for Claude. Give it your LinkedIn profile and your goal, and it pre
 - Two banner prompts and one headshot prompt for ChatGPT, made for your profile
 - A before and after view, and a short plan for posting it
 
-It works for job seekers, founders and business owners, freelancers, and people building a name in their field.
+It works for job seekers, students without a profile yet, founders and business owners, freelancers, and people building a name in their field.
 
 ## How to use it
 
@@ -21,7 +21,7 @@ It works for job seekers, founders and business owners, freelancers, and people 
    - Open [Plugins](https://claude.ai/plugins), click Add, then "Upload plugin", and choose the ZIP. If your sidebar shows "Customize" instead, go to Customize, then Skills, click +, "Create skill", then "Upload a skill".
    - Stuck? See [Anthropic's guide](https://support.claude.com/en/articles/12512180).
 2. **Give Claude your profile.** On a computer, open your LinkedIn profile and choose "Save to PDF". Attach the PDF and a screenshot of the top of your profile.
-3. **Say your goal.** For example:
+3. **Say your goal**, in any language. For example:
    > Do my LinkedIn makeover. I want a job as a data analyst in Pune.
 4. **Answer a few questions** and check every fact. The skill is told not to invent numbers, titles or skills, but you know your career best.
 5. **Make your banner and headshot.** Open ChatGPT, attach your photo, and paste the prompts one at a time. Check the spelling on the banner, and check that the headshot still looks like you.
