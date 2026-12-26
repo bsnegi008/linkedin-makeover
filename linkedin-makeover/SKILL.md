@@ -5,7 +5,7 @@ description: Use to create, improve or audit a LinkedIn profile, including headl
 
 # LinkedIn makeover
 
-Take one person's LinkedIn profile from what it is today to a finished, researched, ready-to-paste version: score, keywords, every text section, and finished prompts that make the banner and headshot in ChatGPT. The person should only have to answer a few questions, check the facts, paste the text, and run two prompts.
+Take one person's LinkedIn profile from what it is today to a finished, researched, ready-to-paste version: score, keywords, every text section, and finished prompts that make the banner and headshot in ChatGPT or Gemini. The person should only have to answer a few questions, check the facts, paste the text, and run two prompts.
 
 Reply in the language the person writes in. Write the profile itself in the language their audience searches in (usually English; ask if unclear).
 
@@ -219,80 +219,91 @@ For a job seeker, "Open to work" or "Seeking opportunities" uses up the most vis
 
 ### 6. Write the banner prompt
 
-The banner is the largest thing on the profile and shows taste before a word is read. Study the profile, choose the idea yourself, and give the person a finished prompt to paste into ChatGPT (or another image tool that handles text) together with their photo. They should not have to fill in anything. If there is no photo yet, choose the colours from their work, and leave out the line about the attached photo and the step that attaches it. If you can create images yourself, run the prompt and check the result for them.
+The banner is the largest thing on the profile and shows taste before a word is read. Study the profile, decide everything yourself, and give the person a finished prompt to paste into ChatGPT or Gemini (Nano Banana). The same prompt works in both. They should not have to fill in a form. If you can create images yourself, run the prompt and check the result for them.
 
-**Think first, then write the prompt.** A weak prompt says "professional LinkedIn banner for a marketer" and gets a blue template. Decide these four things from the profile:
+**1. Collect what is really there.** From the profile and the person: the headline idea, field, two or three real results, a logo file, a screenshot of finished work, a photo, a colour they already use. Whatever is not there stays out of the banner, and the prompt says so by name. No invented tagline, number, badge, website, email or logo.
 
-1. **The line:** 2 to 6 words, plus at most one small line of up to 7. It does not repeat the name or headline, which sit right below it, and it tells the same story as the headline and the first lines of About. No unconfirmed number, and none that you made up because it sounds good.
-2. **The picture:** one thing that belongs to this person's work and to few others. Ask what they handle, make or change every day, then find the single object or moment that stands for it. If only the text tells you whose banner it is, look again.
-3. **The look:** one row from the table below.
-4. **The colours:** one background colour, one text colour, one accent used once. Take them from the photo (clothes or background) or the company's brand, so photo and banner look like a set.
+**2. Pick the layout from the profile.** Choose two that fit, and recommend one.
 
-| Mode | The line says | The picture shows |
-|---|---|---|
-| Job | speciality plus best proof | the work itself |
-| Founder | what the company does, in customer words | the product, real and in use |
-| Clients | the outcome clients get | one finished piece of work |
-| Brand | the belief, as one strong line | an object that carries the idea |
+| Layout | Picture | Choose it for | Needs |
+|---|---|---|---|
+| **One hero object** | one beautifully made thing that stands for their work, in glass, metal, paper or clay | most people | nothing extra |
+| **Real work** | their own screen, package, building or page, lit like a product photo | designers, developers, makers, founders with a product | an image they may show |
+| **Quiet and minimal** | mostly empty, one strong line of text, a small precise object or a diagonal of light | leaders, consultants, finance, law, writers | nothing extra |
+| **Line and proof** | one line, one object, and one confirmed result as the small line | agencies, freelancers, sales | a result they confirmed |
+| **Learning and community** | one object from the classroom, book or workshop | teachers, coaches, course makers | nothing extra |
+| **Company identity** | the logo small and exact, the product large | founders whose company leads | the real logo file |
 
-| Look | What it is | Suits |
-|---|---|---|
-| **Single object** | one beautifully made thing in glass, metal, paper or clay, on a seamless background, soft studio light, long shadow | most people |
-| **Real work, lit like a product photo** | their own screen, package or page, slightly tilted, fine reflection, deep soft shadow. They attach the real image | designers, developers, founders |
-| **Type as the picture** | the line set very large with one clever detail in a letter, everything else empty | writers, speakers, strategists |
-| **Light and architecture** | a wall, a window shadow, one strong diagonal of light | leaders, finance, law, consulting |
-| **Material close-up** | fabric, wood grain, circuit copper, coffee, paper edges, shot very close, calm area for text | makers, food, manufacturing, science |
-| **Fine line drawing** | a few hairline strokes forming one precise shape | data, engineering, research |
+**3. Find the idea.** Ask what this person handles, makes or changes every day, and which single object or moment stands for it. The best ideas show a change: a sketch turning into a product, one piece cut from a long strip, a gap in a perfect row. If only the text tells you whose banner it is, look again.
 
-**What makes it look premium:** one idea, at least half of the area empty, one light source with a believable shadow, real material texture, very large type against very small type, and exact alignment. **What makes it look cheap:** several small icons, neon gradients, glowing networks, floating glass cards, stock people, tool logos, lists of services, drop shadows on text, more than two type sizes. A shape that looks like a famous logo (linked rings, a swoosh, an apple) has to go too.
+**4. Write the text.** One main line of 2 to 6 words, and at most one small line of up to 7. It does not repeat the name or headline, which sit right below, and it tells the same story as About. If they insist on more, keep this order: main line, small line, then one short row. A link cannot be clicked in a banner.
 
-**Size.** LinkedIn shows 1584 x 396, which is 4:1. ChatGPT's image model goes up to 3:1, so the prompt asks for 3:1 and keeps everything inside the middle three quarters of the height. The person then crops the top and bottom to 4:1. The profile photo covers the lower left, more on phones, so text and picture stay in the **right 60%**.
+**5. Choose the colours.** One background, one text colour, one accent used once. Take them from the photo or the company, so photo and banner look like a set.
+
+**What makes it look premium:** one idea, at least half of the area empty, one light source with a believable shadow, real material texture, very large type against small type, exact alignment. **What makes it look cheap:** several small icons, neon gradients, glowing networks, floating cards, stock people, tool logos, lists of services, shadows on text. A shape that resembles a famous logo has to go too.
+
+**Size, and why nothing may be cut.** LinkedIn shows 1584 x 396, which is 4:1. What an image tool returns depends on the tool and the plan: ChatGPT goes up to 3:1, Google lists 4:1 for Nano Banana 2, and free or older versions may return 16:9 or 3:2. So the design must survive a crop from any of these. The prompt does that by putting everything in one **centre strip**, a quarter as tall as the image is wide, with plain background above and below. The crop then removes only background. The profile photo covers the lower left, more on phones, so the left 38% stays empty.
 
 **Prompt to fill in completely before giving it:**
 
-> Create a wide 3:1 banner for my LinkedIn profile. I have attached my profile photo only so that you can match its colours. Do not show me or any other person.
+> Create a premium LinkedIn banner as one very wide image. Use 4:1 if you can, otherwise 3:1, otherwise the widest you have. It will be cropped to LinkedIn's 4:1 (1584 x 396). [I have attached my profile photo only so that the colours match it.] Do not show me or any other person.
 >
-> **Idea:** [one sentence: the picture and what it means]
-> **Scene:** [the object, its material, its angle, what it rests on]
-> **Light:** [direction and softness], one natural shadow, photorealistic, fine material texture.
-> **Background:** plain [colour, with hex], smooth and empty.
-> **Layout:** the left 40% is completely empty background. The text starts just right of that. The [object] stands at the far right with clear space around it. Keep all text and the whole object inside the middle 70% of the height, because the top and bottom will be cropped.
-> **Text:** exactly "[main line]" on [one or two] lines, in a [typeface description, such as high-contrast modern serif or tight heavy grotesque], colour [hex], very large, left-aligned. Below it, exactly "[small line]" in a plain sans, about one quarter of the size. No other words, letters, numbers or logos anywhere.
-> **Colours:** only [background], [text colour] and one accent, [colour], used once on [where].
-> **Feel:** the calm, expensive simplicity of a design studio's campaign. At least half of the image is empty.
-> **Avoid:** icons, gradients, glowing lines, stock-photo look, frames, extra objects, any well-known logo or shape that resembles one.
+> LAYOUT TYPE: [layout in a few words]
+>
+> IDEA: [one sentence: what the picture means]
+>
+> SCENE: [the object, its material, its angle, what it stands on]
+>
+> LIGHT AND FINISH: [light direction and softness, shadow, surface detail]. It looks like a real product photograph.
+>
+> BACKGROUND: [one colour with hex], smooth and empty.
+>
+> SAFE AREA: The left 38% stays completely empty, because my round profile photo covers the lower left. Imagine a horizontal strip across the exact middle of the image, one quarter as tall as the image is wide. All text and every object, complete with its edges, stay inside that strip and do not touch its borders. Above and below the strip there is only plain background, because it will be cut away. Leave a clear margin on the right edge.
+>
+> COMPOSITION: The text block starts at 40% of the image width, left-aligned, on [one or two] lines. The [object] stands at the far right, filling about [60 to 75]% of the strip's height, complete, its middle level with the middle of the text, with clear space between it and the text.
+>
+> TEXT, spelled exactly:
+> 1. Main line, very large, in [typeface description], [colour with hex]: [main line]
+> 2. Small line below, about one quarter of that size, in [typeface description], [colour with hex]: [small line]
+>
+> This is all the text. No [name every item that was not supplied: job title, tagline, button, website, email, phone number, logo].
+>
+> COLOURS: [background], [text colour] and one accent, [colour with hex], only on [where].
+>
+> MUST NOT APPEAR: invented text, numbers, badges or company names; any person or hand; icons, robots, circuit lines, network dots, world maps, skylines; purple-to-pink gradients, neon, particles, lens flare; text shadows, 3D letters, frames, watermarks; [what a lazy version for this field would show].
 
-**A filled example** (an invented founder who sells printed boxes in small quantities):
-
-> **Idea:** one small, perfectly made box stands alone where people expect a warehouse full of them.
-> **Scene:** a single matte kraft-paper mailer box, lid slightly open, seen from a low three-quarter angle, with a thin line of warm light coming from inside. It rests on the same surface as the background.
-> **Light:** soft daylight from the upper left, one long shadow falling to the right.
-> **Background:** plain warm sand, #E9DFD0.
-> **Text:** exactly "Start with 100." on one line, in a tight heavy grotesque, #1E1A16. Below it, exactly "Printed boxes for new brands".
-> **Colours:** only sand, near-black and one accent, tomato red #D8442B, used once on the box's paper seal.
-
-For *type as the picture*, there is no object: describe the detail in the lettering under Scene and drop the object from Layout.
-
-Give **two prompts that differ in idea and look**, not only in colour, and say which you recommend and why.
+For a text-led layout, describe the detail in the lettering under SCENE and leave the object out of COMPOSITION. If there is no photo yet, leave out the sentence in the first bracket and the step that attaches it.
 
 **Tell the person exactly what to do:**
 
-1. Open ChatGPT, attach your profile photo (and the work image, if the prompt uses one), paste the prompt.
+1. Open a new chat in ChatGPT, or in Gemini with image creation on. Attach the photo (and the work image, if the prompt uses one) and paste the prompt.
 2. Check every letter of the text. Image tools still misspell.
-3. If something is off, ask for one change at a time: "Keep everything the same. Only [change]." The ready lines below cover the common ones.
-4. Crop to 4:1 (LinkedIn's own crop when you upload also works) and look at it on your phone.
-5. Send it back here for a check.
+3. To fix something, stay in that chat and change one thing at a time: "Keep this image exactly as it is. Change only one thing: [what is wrong]. Do not add anything new."
+4. Download the image and send it back here. You check it and crop it for them.
+5. Upload the cropped file to LinkedIn and look at it on a phone.
 
-Ready lines for step 3:
+**Crop it for them.** Open the image and find the top and bottom edge of everything that matters: text, object, glow, shadow. A 4:1 crop is `width / 4` tall. If that content fits with a little air, crop around the middle of the content, not blindly around the middle of the image, then resize to 1584 x 396 (3168 x 792 if the original is large enough) and look at the result before you hand it over. If the design came back small, crop a narrower 4:1 area so the text stays large, with the left 38% still empty. With code execution:
 
-- *Text is wrong:* "Keep everything the same. Only correct the text to exactly '[main line]'."
-- *Too busy:* "Remove everything except the [object] and the text. More empty space."
-- *Looks like a template:* "Same text and layout. Make the object look like a real studio photograph: real material, one light, one shadow."
-- *Text keeps failing:* "Same image with no text at all." Then add the line in Canva or any editor.
+```python
+from PIL import Image
+im = Image.open("banner.png").convert("RGB")
+w, h = im.size
+top, bottom = 150, 560          # edges of the content, read from the image
+ch = round(w / 4)
+assert bottom - top <= ch, "content is taller than the crop"
+y = max(0, min(h - ch, (top + bottom - ch) // 2))
+im.crop((0, y, w, y + ch)).resize((1584, 396), Image.LANCZOS).save("linkedin-banner.png")
+```
 
-**When they send the image back,** look at it at full size for spelling and alignment, at 400 px wide for readability, and with a circle over the lower left for overlap. Then ask: if the text were removed, would it still say something about this person? If anyone in the field could use it, change the idea, not the colour.
+**If the content is taller than the crop,** never cut into it. This is common, because image tools draw the object larger than asked and sometimes start the text too far left. Give them this line for the same chat: "Keep the same design, words and style. Make the object clearly smaller, about two thirds of its current size, start the text at 40% of the image width, and place both inside a horizontal strip across the exact middle, one quarter as tall as the image is wide, complete with their edges. Above and below it, only plain background. The left 38% stays empty. Do not add anything new."
 
-**No image tool.** If you can run code, build the same idea as one HTML page at 1584 x 396 with locally loaded fonts, choose a typeface with character over Arial, Inter, Roboto, Montserrat or Poppins, and take a screenshot at scale 2. Use this for type-led banners. Drawn objects rarely look as good as a photograph.
+**If they want to crop it alone:** LinkedIn's own editor crops on upload, or any photo editor works with a 4:1 custom ratio. They drag the frame until all text and the whole object are inside it.
+
+If the text keeps failing, ask for the same image with no text and add the line in Canva or any editor.
+
+**When they send the image back,** look at it at full size for spelling, alignment and cut-off edges, at 400 px wide for readability, and with a circle over the lower left for overlap. Then ask: if the text were removed, would it still say something about this person? When you revise the prompt, keep the last version as the base and change only what they asked for. If anyone in the field could use it, change the idea, not the colour.
+
+**No image tool.** If you can run code, build a text-led banner as an HTML page at 1584 x 396 with locally loaded fonts, choose a typeface with character over Arial, Inter, Roboto, Montserrat or Poppins, and take a screenshot at scale 2.
 
 ### 7. Write the headshot prompt
 
@@ -305,7 +316,7 @@ The photo must be the real person and look like them today. If they meet someone
 **What may be edited:** crop, light, colour, background, small temporary marks.
 **What must not change:** face shape, features, skin tone, age, weight, glasses, beard, hairline, expression. If they want to smile, they need a photo in which they smile.
 
-Give them a finished prompt to paste into ChatGPT with their own photo. Choose the background and clothes note from their field and from the banner, so the two look like a set. Fill in every bracket yourself:
+Give them a finished prompt to paste into ChatGPT or Gemini with their own photo. Choose the background and clothes note from their field and from the banner, so the two look like a set. Fill in every bracket yourself:
 
 > Edit the attached photo of me into a professional LinkedIn headshot. This must stay a real photograph of me.
 >
@@ -394,4 +405,5 @@ Most LinkedIn advice comes from blogs, not LinkedIn. Treat it as a starting poin
 - AuthoredUp, character limits: https://authoredup.com/blog/linkedin-character-limit
 - RightBlogger, banner size and safe area: https://rightblogger.com/blog/linkedin-banner-size
 - Technical.ly, founder profiles: https://technical.ly/entrepreneurship/linkedin-profile-guide-founder-led-sales/
+- Google, Nano Banana 2 (4:1 images): https://blog.google/innovation-and-ai/technology/developers-tools/build-with-nano-banana-2/
 - OpenAI, image prompting (exact text, keeping a face, 3:1 limit): https://developers.openai.com/api/docs/guides/image-prompting

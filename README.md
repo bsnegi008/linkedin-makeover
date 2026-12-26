@@ -9,7 +9,7 @@ A free skill for Claude. Give it your LinkedIn profile and your goal, and it pre
 - A score for your profile today, part by part, and what to fix first
 - Keywords taken from real job posts or your market
 - A new headline, About, experience and skills, written from your own facts
-- Two banner prompts and one headshot prompt for ChatGPT, made for your profile
+- Two banner prompts and one headshot prompt for ChatGPT or Gemini, made for your profile
 - A before and after view, and a short plan for posting it
 
 It works for job seekers, students without a profile yet, founders and business owners, freelancers, and people building a name in their field.
@@ -24,17 +24,17 @@ It works for job seekers, students without a profile yet, founders and business 
 3. **Say your goal**, in any language. For example:
    > Do my LinkedIn makeover. I want a job as a data analyst in Pune.
 4. **Answer a few questions** and check every fact. The skill is told not to invent numbers, titles or skills, but you know your career best.
-5. **Make your banner and headshot.** Open ChatGPT, attach your photo, and paste the prompts one at a time. Check the spelling on the banner, and check that the headshot still looks like you.
+5. **Make your banner and headshot.** Open ChatGPT or Gemini, attach your photo, and paste the prompts one at a time. Check the spelling on the banner, and check that the headshot still looks like you. Then send the banner back to Claude: it crops it to LinkedIn's size (1584 x 396) without cutting any text.
 6. **Update LinkedIn yourself.** Copy each section, paste it into your profile, and upload the two images. The skill does not log in to LinkedIn or change anything there.
 
 **Using Claude Code?** Copy the `linkedin-makeover` folder into `~/.claude/skills/`.
 
 ## Good to know
 
-- Free plans of Claude and ChatGPT have usage limits, so a full makeover may take more than one sitting.
+- Free plans of Claude, ChatGPT and Gemini have usage limits, so a full makeover may take more than one sitting.
 - The score is the skill's own estimate. It does not come from LinkedIn, and nobody can promise you a job or a ranking.
 - Remove your phone number and address from anything you upload.
-- This project is not connected to LinkedIn, Anthropic or OpenAI.
+- This project is not connected to LinkedIn, Anthropic, OpenAI or Google.
 
 ## Found a problem?
 
