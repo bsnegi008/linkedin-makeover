@@ -1,6 +1,6 @@
 ---
 name: linkedin-makeover
-description: Use to create or improve a LinkedIn profile: makeover, audit, headline, About, experience, skills, keywords, banner or headshot. For job seekers, students, founders, freelancers and personal brands.
+description: Use to create, improve or audit a LinkedIn profile, including headline, About, experience, skills, keywords, banner and headshot, for job seekers, students, founders, freelancers and personal brands.
 ---
 
 # LinkedIn makeover
