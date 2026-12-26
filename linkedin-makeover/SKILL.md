@@ -223,72 +223,70 @@ The banner is the largest thing on the profile and shows taste before a word is 
 
 **1. Collect what is really there.** From the profile and the person: the headline idea, field, two or three real results, a logo file, a screenshot of finished work, a photo, a colour they already use. Whatever is not there stays out of the banner, and the prompt says so by name. No invented tagline, number, badge, website, email or logo.
 
-**2. Choose how loud it should be.** An image tool gives back what the prompt dares to ask for. "Minimal, one object, plain background" returns something that looks like a stock template.
+**2. Look at real banners first.** Before deciding anything, look at the banners of 5 to 8 people in the same field with the same or more experience, not at template galleries. LinkedIn often does not open for you, so ask the person for screenshots of 3 people they admire, or use the banners and personal sites you can open. Note for each: background, number of colours, what is pictured, how many words. Say how many you really saw. If you saw none, say so and use the pattern below.
 
-- **Rich** for people who sell imagination: design, marketing, content, video, events, products, education, most founders. A whole scene with many made details. This is the default.
-- **Quiet** for people who sell calm and trust: law, finance, medicine, senior leadership, consulting. One precise object and much empty space, but still a real idea and beautiful material.
+A pattern worth knowing: among well-known designers and founders, most banners are plain. One dark or quiet colour, a logo, a real photo, their own product or book, or a single line. Playful 3D scenes are rare there. Senior people show restraint.
 
-Give one of each when you are not sure, and recommend one.
+**3. Match the level.** The banner should fit the person's experience, and the people they want to be taken seriously by.
 
-**3. Find the big idea.** Ask what this person makes or changes every day, then turn it into something nobody has seen: a scene, not an object. Ways in, with an example for each:
+| Person | Banner |
+|---|---|
+| **10 or more years, leader, founder, consultant, finance, law, medicine** | almost one colour, one real-looking object or photo, one line, a lot of calm |
+| **3 to 10 years, freelancer, specialist** | the same calm, with their own work as the picture and one stronger accent |
+| **Student, first job** | simple and tidy: one object from the field, one honest line, no claim of experience |
+| **Creator, children's products, games, events** | may be colourful and playful, if their audience expects it |
+
+When unsure, choose the calmer one. A banner that is too plain is overlooked. One that looks childish costs respect.
+
+**4. Find the idea.** Ask what this person makes or changes every day, and which real object or moment stands for it. Good ways in:
 
 | Way in | Example |
 |---|---|
-| **Miniature world:** their work as a tiny building site, workshop or city | designer: cranes and trains building an app on a giant phone |
-| **Two worlds meet:** old craft and today's tool in one picture | a marble hand carving with a cursor instead of a chisel |
-| **The words become the thing:** three words that change material as you read | "Design. Build. Ship." from pencil sketch to chrome |
-| **A door opens:** an everyday object pours out a whole world | teacher: an open book from which a landscape grows |
-| **Change in one sweep:** a ribbon, road or wave that turns from raw to finished | baker: flour cloud becoming a finished cake tower |
-| **Impossible scale:** something tiny is huge, or the other way round | accountant: a calm figure-free harbour where receipts are folded into ships |
+| **Their real work,** photographed well (needs an image they may show) | a screen, building, package, page or machine they made |
+| **One object, told in stages** | architect: the same small house as a pencil plan, a card model and cast concrete |
+| **One telling detail, very close** | tailor: a single perfect seam in dark wool |
+| **A quiet place** | teacher: an empty lecture hall with light on one open book |
+| **Order out of many** | accountant: a long stack of paper, one sheet exactly squared on top |
+| **Words only** | writer: one strong line in beautiful type on a plain ground |
 
-If anyone in another field could use the picture, it is not their idea yet. If only the text tells you whose banner it is, look again.
+These are examples of thinking. Do not reuse them as they are, or everyone who uses this skill gets the same banner. If anyone in another field could use the picture, look again.
 
-**4. Fill the scene with things from their real work.** List 6 to 10 objects, tools or shapes from the field, and give each one a job in the scene. A designer's vector handles become crane cables. Loose icons around a headline are decoration, and they look cheap.
+**5. Make it look expensive.** Real materials (stone, paper, metal, glass, cloth, wood), one large soft light with long quiet shadows, photorealistic finish, exact alignment, generous empty space. Two or three neutral tones and one small accent. Let one tone come from the photo or the company, so photo and banner look like a set.
 
-**5. Name the art direction.** Say which kind of image it is (handmade miniature set, editorial collage, sculptural 3D, experimental type), three or four materials, the light, and depth in three layers: blurred pieces near the camera, the sharp scene, quiet shapes far behind. Never name a living artist or copy a known campaign.
+**What makes it look cheap or childish:** clay or toy 3D, floating icons, rainbow gradients, glowing ribbons, neon, robots, brains, circuit lines, stock people, tool logos, lists of services, shadows on text. A shape that resembles a famous logo has to go too.
 
-**6. Write the text.** One main line of 2 to 6 words, and at most one small line of up to 7. It does not repeat the name or headline, which sit right below, and it tells the same story as About. A link cannot be clicked in a banner.
+**6. Write the text.** One main line of 2 to 6 words, and at most one small line of up to 7. It does not repeat the name or headline, which sit right below, and it tells the same story as About. No boast that the profile cannot prove. A link cannot be clicked in a banner.
 
-**7. Choose the colours.** For a rich banner, one strong background and three or four confident colours that belong together. For a quiet one, one background, one text colour, one accent. Let one of them come from the photo or the company, so photo and banner look like a set.
-
-**What makes it look cheap:** loose icons, glowing networks, robots, brains, code rain, stock people, tool logos, lists of services, shadows on text. A shape that resembles a famous logo or play button has to go too.
-
-**Size, and why nothing may be cut.** LinkedIn shows 1584 x 396, which is 4:1. What an image tool returns depends on the tool and the plan: ChatGPT goes up to 3:1, Google lists 4:1 for Nano Banana 2, and free or older versions may return 16:9 or 3:2. So the design must survive a crop from any of these. The prompt does that by putting everything in one **centre strip**, a quarter as tall as the image is wide, with plain background above and below. The crop then removes only background. The profile photo covers the lower left, more on phones, so the left 28% holds nothing important.
+**Size, and why nothing may be cut.** LinkedIn shows 1584 x 396, which is 4:1. What an image tool returns depends on the tool and the plan: ChatGPT goes up to 3:1, Google lists 4:1 for Nano Banana 2, and free or older versions may return 16:9 or 3:2. So the design must survive a crop from any of these. The prompt does that by keeping text and object near the middle of the height, with plain background above and below, so the crop removes only background. The profile photo covers the lower left, more on phones, so the left 30% holds nothing important. On a 16:9 or 3:2 image the 4:1 area is only about 45% or 38% of the height, so if the tool returns one of these, use the smaller-object line below.
 
 **Prompt to fill in completely before giving it:**
 
-> You are an award-winning art director and 3D artist. Create a portfolio-level LinkedIn banner for a [role and field, without the name]. It must make people in this field stop scrolling and ask how it was made. Be bold and inventive. [What the lazy version would show] is a failure. [I have attached my profile photo only so that the colours match it.] Do not show me or any other real person.
+> Act as the art director of a top design studio. Create the LinkedIn banner of a [role and level, without the name]. It must feel [three words, such as senior, calm and precise], like a spread in an architecture magazine. Nothing playful, nothing cartoon-like. [I have attached my profile photo only so that the colours match it.] Do not show me or any other person.
 >
-> FORMAT: one very wide image. Use 4:1 if you can, otherwise 3:1, otherwise the widest you have. It will be cropped to LinkedIn's 4:1 (1584 x 396). Imagine a horizontal strip across the exact middle, one quarter as tall as the image is wide. All text and every main object, complete with its edges, stay inside that strip. Above and below it there is only background, floor and soft shapes, because it will be cut away.
+> FORMAT: one very wide image. Use 4:1 if you can, otherwise 3:1, otherwise the widest you have. One continuous photograph fills the whole frame from edge to edge, with no bars and no borders. It will be cropped to LinkedIn's 4:1 (1584 x 396), so all text and all objects, complete with their edges, stay close to the middle of the height, with clear empty space above and below them.
 >
-> BIG IDEA: [one or two sentences]
+> IDEA: [one sentence]
 >
-> STYLE: [kind of image, materials, mood]
+> SCENE: [the object or place, its exact material, its angle, what it stands on, and what makes it belong to this person's work]
 >
-> SCENE: [what happens, with one huge element, a few medium ones and many small ones, and what changes from left to right]
+> LIGHT AND FINISH: photorealistic, medium format photography. One large soft light from the upper right, long quiet shadows, gentle falloff. Visible [texture of the materials].
 >
-> DETAILS, each with a job in the scene: [6 to 10 things from their real work]
+> COLOUR: almost monochrome. [Background with hex], [second tone], [third tone]. One accent only, a small amount of [colour], on [where].
 >
-> DEPTH: small blurred pieces close to the camera, the sharp main scene in the middle, quiet large shapes far behind.
+> COMPOSITION: The [object] stands between 64% and 95% of the image width, about [45 to 55]% of the image height, vertically centred. The text stands on the plain background and starts at 31% of the image width, left-aligned, perfectly straight, vertically centred on the object, with generous space to it. The left 30% is empty background, because my round profile photo covers it.
 >
-> LIGHT AND FINISH: [light direction and mood, shadows, surface detail]
+> TEXT, spelled exactly, crisp and large enough to read on a phone: main line, in [one or two] lines, in [typeface description], [colour]: "[main line]". Small line below, about a third of that size, [colour that is clearly readable on the background]: "[small line]". This is all the text in the image.
 >
-> COLOUR: [background and three or four colours]
->
-> COMPOSITION: The text stands on a calm area and starts at 31% of the image width, left-aligned and perfectly straight. The scene fills the right 45% and reaches toward the text without touching it. The left 28% holds only background colour and soft shapes, because my round profile photo covers it.
->
-> TEXT, spelled exactly, sharp and easy to read on a phone: main line, very large, in [typeface description], [colour]: [main line]. Small line below, about a quarter of that size: [small line]. This is all the text in the image. No other words, letters or numbers anywhere, not even on small objects.
->
-> AVOID: logos, brand marks, app icons of real companies, badges, watermarks, robots, brains, circuit lines, network dots, code rain, clutter behind the text, [what else would look cheap in this field].
+> AVOID: logos, brand marks, badges, clay or toy look, floating icons, ribbons, neon, rainbow gradients, particles, robots, circuit lines, watermarks, extra text, [the obvious stock picture for this field].
 
-For a quiet banner, use the same prompt with one object as the SCENE, two or three details, and "at least half of the image stays empty" under COMPOSITION. If there is no photo yet, leave out the sentence about it and the step that attaches it.
+For the second prompt, keep the level and change the idea and the background, for example a light version. For a playful audience, replace the second and third sentence and the finish. If there is no photo yet, leave out the sentence about it and the step that attaches it.
 
 **Tell the person exactly what to do:**
 
 1. Open a new chat in ChatGPT, or in Gemini with image creation on. Attach the photo (and the work image, if the prompt uses one) and paste the prompt.
 2. Check every letter of the text. Image tools still misspell.
 3. To fix something, stay in that chat and change one thing at a time: "Keep this image exactly as it is. Change only one thing: [what is wrong]. Do not add anything new."
-4. If the tool says the image failed or asks for the original again, open a new chat and paste the whole prompt again. If the first result looks plain, ask in the same chat: "Too plain. Keep the idea and the text, and make the scene twice as rich, with more made details from the brief."
+4. If the tool says the image failed or asks for the original again, open a new chat and paste the whole prompt again. If the image has dark bars at the top and bottom, ask in the same chat: "Remove the bars. One continuous photograph fills the whole frame from edge to edge." If it looks plain, ask for richer material, light and detail on the same object, not for more objects.
 5. Download the image and send it back here. You check it and crop it for them.
 6. Upload the cropped file to LinkedIn and look at it on a phone.
 
@@ -305,13 +303,13 @@ y = max(0, min(h - ch, (top + bottom - ch) // 2))
 im.crop((0, y, w, y + ch)).resize((1584, 396), Image.LANCZOS).save("linkedin-banner.png")
 ```
 
-**If the content is taller than the crop,** never cut into it. This is common, because image tools draw the object larger than asked and sometimes start the text too far left. Give them this line for the same chat: "Keep the same design, words and style. Pull the camera back, so that all text and the whole scene, complete with their edges, fit inside a horizontal strip across the exact middle, one quarter as tall as the image is wide. Above and below it, only background. The text starts at 31% of the image width and the left 28% holds only background. Do not add anything new."
+**If the content is taller than the crop,** never cut into it. This is common, because image tools draw the object larger than asked and sometimes start the text too far left. Give them this line for the same chat: "Keep the same design, words and style. Pull the camera back, so that the object and the text become about one quarter smaller and sit in the middle of the height, with much more empty background above and below. The photograph still fills the whole frame, with no bars. The text starts at 31% of the image width and the left 30% holds only background. Do not add anything new."
 
 **If they want to crop it alone:** LinkedIn's own editor crops on upload, or any photo editor works with a 4:1 custom ratio. They drag the frame until all text and the whole object are inside it.
 
 If the text keeps failing, ask for the same image with no text and add the line in Canva or any editor.
 
-**When they send the image back,** look at it at full size for spelling, alignment and cut-off edges, at 400 px wide for readability, and with a circle over the lower left for overlap. Then ask: if the text were removed, would it still say something about this person? When you revise the prompt, keep the last version as the base and change only what they asked for. If anyone in the field could use it, change the idea, not the colour.
+**When they send the image back,** look at it at full size for spelling, alignment and cut-off edges, at 400 px wide for readability, and with a circle over the lower left for overlap. Then ask: if the text were removed, would it still say something about this person? When you revise the prompt, keep the last version as the base and change only what they asked for. If anyone in the field could use it, change the idea, not the colour. Last question: would someone with this person's experience be proud to have it on their profile?
 
 **No image tool.** If you can run code, build a text-led banner as an HTML page at 1584 x 396 with locally loaded fonts, choose a typeface with character over Arial, Inter, Roboto, Montserrat or Poppins, and take a screenshot at scale 2.
 
@@ -399,6 +397,7 @@ Suggest noting search appearances and profile views on the day of the change, th
 - [ ] Highlights do not make the career look smaller than it was
 - [ ] The tone matches the goal: no sales offer if they only want to show ability
 - [ ] Two banner prompts and one headshot prompt given, with no brackets left in them
+- [ ] The banner fits the person's level of experience and would not look childish next to their peers
 - [ ] Once the images exist: every letter on the banner checked, viewed small and with the photo circle
 - [ ] Once it exists: the headshot still looks like the person
 - [ ] The three strangers can all say what the person does

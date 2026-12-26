@@ -9,7 +9,7 @@ A free skill for Claude. Give it your LinkedIn profile and your goal, and it pre
 - A score for your profile today, part by part, and what to fix first
 - Keywords taken from real job posts or your market
 - A new headline, About, experience and skills, written from your own facts
-- Two banner prompts and one headshot prompt for ChatGPT or Gemini, made for your profile
+- Two banner prompts and one headshot prompt for ChatGPT or Gemini, matched to your field and your level of experience
 - A before and after view, and a short plan for posting it
 
 It works for job seekers, students without a profile yet, founders and business owners, freelancers, and people building a name in their field.
