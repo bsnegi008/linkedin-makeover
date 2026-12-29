@@ -7,10 +7,12 @@ A free skill for Claude. Give it your LinkedIn profile and your goal, and it pre
 ## What you get
 
 - A score for your profile today, part by part, and what to fix first
-- Keywords taken from real job posts or your market
+- Keywords taken from real job posts or your market, and where each one goes
+- If you are self-employed or freelance: an entry that shows your work, so it does not read as "between jobs"
+- If you do two kinds of work: which one should lead and how the other supports it
 - A new headline, About, experience and skills, written from your own facts
 - Two banner prompts and one headshot prompt for ChatGPT or Gemini, matched to your field and your level of experience
-- A before and after view, and a short plan for posting it
+- A before and after view, two short connection notes, and a plan for updating your profile
 
 It works for job seekers, students without a profile yet, founders and business owners, freelancers, and people building a name in their field.
 

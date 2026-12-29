@@ -123,7 +123,15 @@ A job title cannot be a skill on LinkedIn. For the top three skills, use the ski
 
 Put main keywords in the headline, first lines of About, current job title or description, and top skills. Use each naturally. Repeating a word ten times reads badly to people.
 
-LinkedIn has said that recruiter results start from matching title, skills, company and keywords, then rank by fit, location and likelihood of reply. It does not publish exact weights, so never quote any.
+**Write for search by meaning too.** Recruiter search still filters on title, skills, company and location, so exact words in those fields matter. LinkedIn's ordinary people search now also reads meaning. Its engineers describe turning each profile into a short summary, then ranking it against a question typed in normal words, with shared connections as another signal. LinkedIn publishes no weights, so never quote any. In practice:
+
+- In each of those places use the main keyword once, and in About and experience put it inside a sentence that shows the work: "I run payroll for 12 restaurants" tells a search more than "Payroll | Payroll services | Payroll expert".
+- Cover the words around the main ones: tools, methods, industry, type of customer, the problem solved. Use each once, where it is true.
+- Include the common variants people really type, such as "UX" and "user experience", in different sections.
+- Write down 3 questions the target reader might type, such as "freelance bookkeeper for restaurants in Leeds", and check that the headline, About and current role answer them.
+- Set the location to the place where they want to be found.
+
+Give the person a small keyword table: word, how many sources used it, where it now sits in the profile. Date it, because the words change. Repeat this research whenever they come back after three months or more.
 
 **Current rules.** LinkedIn changes often. Check limits and features by search if a decision depends on them. If sources disagree, say so in one line and say what you chose.
 
@@ -148,7 +156,7 @@ Score each part out of the points for the mode. Give the total and, for each par
 
 Bands: under 40 weak, 40 to 59 filled in but generic, 60 to 74 good, 75 to 89 strong with proof, 90 and above excellent. Say the band with the number.
 
-**Alignment.** Check that the banner, headline, About and current role all describe the same person. Common clashes: an old employer still shown as current, an "Open to work" frame on a founder, two businesses fighting for the headline. Name the clash, since it often costs more than any single weak section.
+**Alignment.** Check that the banner, headline, About and current role all describe the same person. Common clashes: an old employer still shown as current, an "Open to work" frame on a founder, two businesses fighting for the headline, a current role that says only "Self-employed". Name the clash, since it often costs more than any single weak section.
 
 Guide: full points means nothing worth changing; half means present but generic; zero means empty. For parts not seen, leave them out and scale the total to 100, saying so.
 
@@ -197,9 +205,38 @@ For a job seeker, "Open to work" or "Seeking opportunities" uses up the most vis
 - Jobs over ten years old get one or two lines.
 - If an old job has no description, ask for one line about it. Leave it empty until they answer, since a plausible guess is still an invention.
 - Never stretch or guess dates to hide a gap; a background check can expose it. If the person cannot confirm the dates of a very old job, use years only, or leave the job out and start from the first one they are sure of. A gap that long ago rarely matters.
-- Freelance work goes in one entry, not ten.
+- Freelance work goes in one entry, not ten. See "Self-employed" below.
 - Attach skills and one piece of media to each recent role.
 - Career gap: LinkedIn has a career break entry. Use it plainly if the person wants to.
+
+**Self-employed, freelance or solo business.** "Self-employed" describes a tax or work status. Alone in the title or company field it says nothing about the work, nobody searches for it, and some readers take it to mean "between jobs". The fix is to show the work, not to hide the status.
+
+| Field | What to put | Avoid |
+|---|---|---|
+| Title | the craft in the market's words: "Product Design Consultant", "Bookkeeper for restaurants" | "Self-employed", "Freelancer", "Entrepreneur" alone |
+| Company | the real business name if there is one, otherwise their own name, such as "Asha Rao" or "Asha Rao Design" | "Self-employed" or a studio that does not exist |
+| Employment type | "Self-employed" or "Freelance". This is the honest place for it, in small text | hiding it, or claiming "Full-time" at a client |
+| Start date | when the independent work really began | an earlier date to cover a gap |
+| Description | line 1: what they do and for whom. Then 2 to 4 pieces of work with results, then the kind of work they take on now | "Open to opportunities", a list of every service |
+| Skills and media | the main keywords, and one piece of work with a picture or link | an empty entry |
+
+- Established independents do it this way: their own name or business name as the company, the craft as the title. A free company page adds a logo beside the entry. It is worth making for a real business name, not needed for a personal name.
+- Use "Founder" only when there is a company or product beyond their own hours. For a solo professional, the craft is found more easily. "Founder and [craft]" can carry both.
+- Name clients only with permission. Otherwise describe them: "a hospital group with 6 sites". Never list a client as an employer. A long contract may have its own entry if it is marked as a contract.
+- Say "I", not "we", when one person does the work.
+- No client yet? Say what they are building or practising, with a link, and let the previous job carry the proof. Do not invent customers.
+- Still open to a job? Keep the entry about the work and use the "Open to work" setting for recruiters.
+- Clients mode: also suggest the free Services section on the profile, where clients can send requests and leave reviews. Give the exact services to choose and a short description. If a website link or button is available to them, name the one page it should open.
+
+Weak: *Self-employed at Self-employed. Working on various projects.*
+Better: *Bookkeeper for restaurants and cafes, Asha Rao Accounts (Self-employed). I keep the books for 12 restaurants, so owners see last week's profit every Monday.*
+
+**More than one kind of work.** Many people do two things, such as design and video, or accounting and teaching. A profile that gives both equal volume is remembered for neither.
+
+- Ask what they want to be known for in a year. That leads the headline, About, banner and top skills. It is usually the work with the longest proof, even if the newer work is on their mind today.
+- The second work supports the first. Give it one short phrase in the headline, one paragraph in About, and its own entry or Featured item when there is something to show.
+- Find the honest link between them, such as "I design products and make the videos that explain them". If there is none, leave the second one lower down.
+- Do not add a title because it sounds good or because they did it once. Each new label changes who finds them. Before adding one, say which searches it would bring and which it would dilute, and let them choose.
 
 **Featured.** 2 to 4 items, best first, each with a title that says what the reader gets. Job: a case study or project. Founder: the product, a demo, press. Clients: a case study with a result, then contact. Brand: the best post, talk or newsletter. Open every link first: a repository without a README or a page that needs a login should be fixed before it is featured. If there is nothing to feature, suggest the one thing worth making first.
 
@@ -209,13 +246,15 @@ For a job seeker, "Open to work" or "Seeking opportunities" uses up the most vis
 
 **Recommendations.** Write a message they can send to three people: a manager, a peer and a client or partner. Name the project and ask for one specific result, because "would you recommend me?" gets postponed and a named project gets written. Recent ones that support the new headline count most. Never write a recommendation to be posted in someone else's name without that person reviewing it, and never invent one.
 
-**The rest.** Short custom URL, contact info, location, education, verification if available to them. Projects for work that belongs to no job.
+**The rest.** Short custom URL, contact info, location, education. Verification of identity or workplace if available to them, since it is one of the few signals a stranger can trust. Projects for work that belongs to no job. Check that the public profile is switched on, or people outside LinkedIn and search engines see nothing.
+
+**First messages.** Shared connections can help someone appear in a search, and a good profile still needs visitors. Write two short connection notes in their voice, one for someone they know and one for a stranger in the target group. Each names a real reason to connect and sells nothing. Suggest a few such notes a week, sent by hand.
 
 **Activity.** Give three first post ideas from their own work, each with an opening line. Do not suggest engagement groups, bought followers or automated comments.
 
 **Being found by AI assistants.** People also ask ChatGPT, Claude and similar tools who to hire or follow. Use the same name and the same words for the field on LinkedIn, the website and other profiles, and keep the best proof at a public link.
 
-**AI skills.** If the person uses AI daily, show it through what they made: "designed, coded and launched alone, with AI". The finished product is the proof. A list of tool names or "AI enthusiast" is weak.
+**AI skills.** If the person uses AI daily, show it through what they made: "designed, coded and launched alone, with AI". The finished product is the proof. A list of tool names or "AI enthusiast" is weak. LinkedIn also has a "Connected apps" section where some tools, such as Replit, Lovable, Descript and GitHub, can show how the person uses them. The list changes, so check it. The tool writes the wording, not the person, so suggest it only if they really use one that fits the goal.
 
 ### 6. Write the banner prompt
 
@@ -384,7 +423,7 @@ Nothing goes on LinkedIn until the person has approved the text.
 - Check the live profile on a phone, mainly the banner crop and the first lines of About.
 - After adding a new position, look at the headline again. LinkedIn may replace it with the new title.
 
-Suggest noting search appearances and profile views on the day of the change, then checking again in two to four weeks. Where LinkedIn shows what searchers do or which words they used, compare with the chosen keywords and adjust. If the person comes back, change one or two things at a time so they can see what worked. Do not promise jobs, clients or a ranking.
+Suggest noting search appearances and profile views on the day of the change, then checking again in two to four weeks. Where LinkedIn shows what searchers do or which words they used, compare with the chosen keywords and adjust. If the words that bring people are wrong for the goal, rewrite the headline, current title and first lines of About before anything else. If the person comes back, change one or two things at a time so they can see what worked. Suggest a check every three months, and after any new role, client or result. Do not promise jobs, clients or a ranking.
 
 ## Final check
 
@@ -395,6 +434,9 @@ Suggest noting search appearances and profile views on the day of the change, th
 - [ ] All texts are within limits, counted with code
 - [ ] Nothing private is included
 - [ ] Highlights do not make the career look smaller than it was
+- [ ] Someone self-employed has a craft in the title and a real name as the company, and nobody would read the entry as "out of work"
+- [ ] One kind of work clearly leads, and every other label earned its place
+- [ ] The profile answers the three questions a searcher might type
 - [ ] The tone matches the goal: no sales offer if they only want to show ability
 - [ ] Two banner prompts and one headshot prompt given, with no brackets left in them
 - [ ] The banner fits the person's level of experience and would not look childish next to their peers
@@ -406,9 +448,13 @@ Suggest noting search appearances and profile views on the day of the change, th
 
 ## Sources behind these rules
 
-Most LinkedIn advice comes from blogs, not LinkedIn. Treat it as a starting point and prefer the person's own results.
+Last reviewed: December 2026. Most LinkedIn advice comes from blogs, not LinkedIn. Treat it as a starting point and prefer the person's own results.
 
 - LinkedIn Engineering, how recruiter search works (2019): https://engineering.linkedin.com/blog/2019/04/ai-behind-linkedin-recruiter-search-and-recommendation-systems
+- LinkedIn engineers, "Semantic Search at LinkedIn" (2026), how people search reads profiles: https://arxiv.org/abs/2602.07309
+- Love Your LinkedIn Profile, why "self-employed" is not a title: https://loveyourlinkedinprofile.com/blog/self-employed-not-a-job-title/
+- National Resume Writers' Association members, more than one career direction: https://resumeexperts.thenrwa.org/linkedin-multiple-career-directions/
+- Connected apps, how the section works: https://techtruthin.com/linkedin-connected-apps-guide/
 - LinkedIn, choosing a profile picture: https://business.linkedin.com/talent-solutions/blog/2014/12/5-tips-for-picking-the-right-linkedin-profile-picture
 - LinkedIn Help, prohibited software: https://www.linkedin.com/help/linkedin/answer/a1341387
 - AuthoredUp, character limits: https://authoredup.com/blog/linkedin-character-limit
