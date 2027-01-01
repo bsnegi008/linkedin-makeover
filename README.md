@@ -4,6 +4,13 @@ A free skill for Claude. Give it your LinkedIn profile and your goal, and it pre
 
 **[Download the skill (ZIP)](https://github.com/bsnegi008/linkedin-makeover/raw/main/linkedin-makeover.zip)**
 
+## Two steps, two free skills
+
+1. **First, get your LinkedIn makeover.** That is this skill.
+2. **Then, make your LinkedIn intro video** with the [LinkedIn Intro Video skill](https://github.com/bsnegi008/linkedin-intro-video).
+
+Keep this order. The video is made from your profile, so an updated profile gives you a better video.
+
 ## What you get
 
 - A score for your profile today, part by part, and what to fix first
@@ -28,6 +35,7 @@ It works for job seekers, students without a profile yet, founders and business 
 4. **Answer a few questions** and check every fact. The skill is told not to invent numbers, titles or skills, but you know your career best.
 5. **Make your banner and headshot.** Open ChatGPT or Gemini, attach your photo, and paste the prompts one at a time. Check the spelling on the banner, and check that the headshot still looks like you. Then send the banner back to Claude: it crops it to LinkedIn's size (1584 x 396) without cutting any text.
 6. **Update LinkedIn yourself.** Copy each section, paste it into your profile, and upload the two images. The skill does not log in to LinkedIn or change anything there.
+7. **Next, make your intro video.** When your new profile is live, save it as a PDF again and use the [LinkedIn Intro Video skill](https://github.com/bsnegi008/linkedin-intro-video).
 
 **Using Claude Code?** Copy the `linkedin-makeover` folder into `~/.claude/skills/`.
 
